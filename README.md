@@ -1,0 +1,2 @@
+# matthewGPT
+Following 3b1b video to make a basic GPT
